@@ -83,9 +83,11 @@ Scenario: Validate Emailaddress
 
 * Backgroundcolor of the input element should be lightgreen."
 
-Use case 06:
+---
 
 ### TC1.6 Successful searches counter
+
+Use case 06:
 
 Scenario: Successful searches
 
@@ -96,4 +98,20 @@ Scenario: Successful searches
 ### Expected
 
 * Counter for amount of successful searches increases.
+
+---
+
+### TC2.1 Logger updates globally
+
+Use case 07:
+
+Scenario: Successful searches
+
+#### Test steps
+
+* After any user enters correct data in any of the fields.
+
+### Expected
+
+* Counter for amount of successful searches increases globally.
 
