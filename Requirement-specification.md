@@ -5,11 +5,12 @@
 ### 📄 Use Case – Validate Multiple inputfields
 
 - **Actor:** User  
-- **Goal:** Able to check format of password, date, phonenumber, personalnumber and emailaddress.
+- **Goal:** Able to check format of password, phonenumber, personalnumber, date and emailaddresses.
 - **Scenario:**
   #### 1. The user enters data in any of the fields.
   #### 2. The system validates the input using the validator-sv module.
   #### 3. Background color changes to lightgreen if OK.
+  #### 4. Counter increase for every time it's validated correctly.
 
 | ID | Name | Type | Status | Clear Description | Testable | Priority |
 |----|------|------|--------|-------------------|----------|----------|
@@ -24,22 +25,7 @@
 
 ---
 
-## 2. Non-Functional Product Requirements
-
-### 🔧 Quality Requirements
-
-| Requirement       | Description                                             | Testability                                  |
-|-------------------|---------------------------------------------------------|----------------------------------------------|
-| **Availability**  | The application should be accessible via modern browsers. | Manually tested in multiple browsers.        |
-| **Performance**   | Color changes should load within 2 seconds.               | Measure load time using browser dev tools.   |
-| **Usability**     | The UI should be clear with intuitive navigation.         | User testing and feedback.                   |
-
-
----
-
-## 3. Non-Functional Organizational Requirements
-
-### 3.1 🔄 Version Control
+## 3 🔄 Version Control
 
 - **Strategy:** Git with GitHub as remote repository  
 - **Workflow:** Git Flow model  
