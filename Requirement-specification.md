@@ -25,7 +25,7 @@
 
 ---
 
-## 3 🔄 Version Control
+## 2 🔄 Version Control
 
 - **Strategy:** Git with GitHub as remote repository  
 - **Workflow:** Git Flow model  
